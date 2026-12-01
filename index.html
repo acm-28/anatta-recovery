@@ -3,15 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ANATTA · Recovery &amp; Bienestar Deportivo | Buenos Aires</title>
-  <meta name="description" content="Kits de recuperación deportiva, movilidad miofascial e hidratación funcional en Buenos Aires. Entregas en CABA y GBA." />
+  <title>ANATTA · Recovery Deportivo &amp; Hidratación | Buenos Aires</title>
+  <meta name="description" content="Kits de recuperación miofascial, movilidad e hidratación con electrolitos habilitados en CABA y GBA." />
   <link rel="icon" type="image/svg+xml" href="assets/logo-anatta.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
   <header class="navbar">
     <div class="container nav-inner">
       <a href="#inicio" class="brand">
@@ -19,150 +21,284 @@
         <span data-brand>ANATTA</span>
       </a>
       <nav class="nav-links" aria-label="Navegación principal">
-        <a href="#kits">Kits Recovery</a>
-        <a href="#ritual">Ritual 5 min</a>
-        <a href="#alianzas">Alianzas &amp; Mayoristas</a>
+        <a href="#diagnostico">Tu Protocolo</a>
+        <a href="#kits">Kits</a>
+        <a href="#ritual">Timer 5'</a>
+        <a href="#faq">FAQ</a>
       </nav>
-      <a href="#kits" class="btn btn-primary btn-sm" data-wa-trigger data-product="Consulta general Anatta Recovery">
-        Pedir por WhatsApp
-      </a>
+      <button type="button" class="btn btn-gold btn-sm" data-wa-trigger data-product="Consulta rápida Anatta Recovery">
+        Pedir ahora
+      </button>
     </div>
   </header>
 
   <main>
     <section id="inicio" class="hero">
+      <div class="hero-spotlight" id="heroSpotlight"></div>
       <div class="container hero-grid">
         <div>
-          <span class="eyebrow" data-city>Buenos Aires · CABA &amp; GBA</span>
-          <h1>Recuperá mejor. Rendí todos los días.</h1>
+          <span class="mono-tag"><span class="pulse-dot"></span> <span data-city>Buenos Aires · CABA &amp; GBA</span></span>
+          <h1>Entrená fuerte. <span class="highlight">Volvé a cero</span> en 5 minutos.</h1>
           <p class="hero-sub">
-            Equipamiento minimalista de liberación miofascial y movilidad combinado con hidratación funcional habilitada, diseñado para entrenar, correr y volver a tu centro sin cargas musculares.
+            Equipamiento compacto de liberación miofascial y movilidad unido a electrolitos habilitados por ANMAT. Pensado para runners, gym y estudios de Buenos Aires.
           </p>
           <div class="hero-actions">
-            <a href="#kits" class="btn btn-primary">Ver Kits Recovery</a>
-            <a href="#alianzas" class="btn btn-outline" data-email-link>Contacto Comercial</a>
+            <a href="#diagnostico" class="btn btn-gold">Armar mi protocolo</a>
+            <a href="#kits" class="btn btn-ghost">Ver Kits y Precios</a>
           </div>
-          <div class="trust-pills">
-            <span class="pill">Entregas en CABA &amp; GBA</span>
-            <span class="pill">Suplementación con RNE / RNPA</span>
-            <span class="pill">Reposición mensual</span>
+          <div class="hero-metrics">
+            <div>
+              <div class="metric-val">05:00</div>
+              <div class="metric-lbl">Minutos post-entreno</div>
+            </div>
+            <div>
+              <div class="metric-val">24–48h</div>
+              <div class="metric-lbl">Entregas CABA &amp; GBA</div>
+            </div>
+            <div>
+              <div class="metric-val">RNE/RNPA</div>
+              <div class="metric-lbl">Suples certificados</div>
+            </div>
           </div>
         </div>
-        <div class="hero-media">
-          <img src="assets/hero-recovery.jpg" alt="Kit de recuperación deportiva Anatta sobre piedra y lino natural" />
+
+        <div class="hero-visual">
+          <div class="hero-frame">
+            <img src="assets/hero-recovery.jpg" alt="Setup de recovery deportivo Anatta" />
+            <div class="floating-badge">
+              <div>
+                <strong>Edición Verano · Stock CABA</strong>
+                <span>Hardware recovery + reposición cada 30 días</span>
+              </div>
+              <span class="mono-tag">DISPONIBLE</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="kits" class="section section-alt">
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>LIBERACIÓN MIOFASCIAL</span><span class="sep">✦</span>
+        <span>ELECTROLITOS RNE / RNPA</span><span class="sep">✦</span>
+        <span>MOVILIDAD ARTICULAR</span><span class="sep">✦</span>
+        <span>ENTREGAS CABA &amp; GBA</span><span class="sep">✦</span>
+        <span>REPOSICIÓN DÍA 25</span><span class="sep">✦</span>
+        <span>LIBERACIÓN MIOFASCIAL</span><span class="sep">✦</span>
+        <span>ELECTROLITOS RNE / RNPA</span><span class="sep">✦</span>
+        <span>MOVILIDAD ARTICULAR</span><span class="sep">✦</span>
+        <span>ENTREGAS CABA &amp; GBA</span><span class="sep">✦</span>
+        <span>REPOSICIÓN DÍA 25</span><span class="sep">✦</span>
+      </div>
+    </div>
+
+    <!-- Interacción 1: Diagnóstico rápido -->
+    <section id="diagnostico" class="section reveal">
       <div class="container">
         <div class="section-head">
-          <span class="eyebrow">Edición Verano · Stock CABA</span>
-          <h2>Elegí tu formato de Recovery</h2>
-          <p>Diseñados para usar en 5 minutos post-entreno en el club, el gimnasio o tu casa.</p>
+          <span class="mono-tag">01 // Selector Inteligente</span>
+          <h2>¿Qué necesitás recuperar hoy?</h2>
+          <p class="section-sub">Tocá tu perfil de entrenamiento para ver el protocolo exacto de 5 minutos y el kit ideal para vos.</p>
+        </div>
+
+        <div class="diag-shell">
+          <div class="chip-group" role="tablist" aria-label="Tipo de entrenamiento">
+            <button type="button" class="chip-btn active" data-diag="running">Running &amp; Piernas</button>
+            <button type="button" class="chip-btn" data-diag="gym">Gym &amp; Espalda</button>
+            <button type="button" class="chip-btn" data-diag="pilates">Pilates &amp; Movilidad</button>
+            <button type="button" class="chip-btn" data-diag="verano">Calor &amp; Fatiga Verano</button>
+          </div>
+
+          <div class="diag-result" id="diagResult">
+            <div class="diag-grid">
+              <div class="diag-box">
+                <small>Foco anatómico</small>
+                <div id="diagFocus">Fascia plantar, gemelos y banda iliotibial</div>
+              </div>
+              <div class="diag-box">
+                <small>Rutina sugerida</small>
+                <div id="diagRoutine">2 min pelota bajo pie/gemelo + 2 min banda en cadera + electrolitos fríos</div>
+              </div>
+              <div class="diag-box">
+                <small>Kit recomendado</small>
+                <div id="diagKit">Combo Recovery Pro (Kit + Electrolitos)</div>
+              </div>
+            </div>
+            <div class="diag-footer">
+              <span class="mono-tag" id="diagTip">TIP: Ideal post-fondos con calor en CABA</span>
+              <button type="button" class="btn btn-gold btn-sm" id="diagOrderBtn" data-wa-trigger data-product="Combo Recovery Pro — Perfil Running">
+                Pedir este protocolo
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interacción 2: Kits + Toggle Reposición Mensual -->
+    <section id="kits" class="section section-sand reveal">
+      <div class="container">
+        <div class="kits-header-row">
+          <div class="section-head">
+            <span class="mono-tag">02 // Equipamiento &amp; Recompra</span>
+            <h2>Elegí cómo empezar</h2>
+            <p class="section-sub">Alterná entre compra única o con reposición mensual automática cada 30 días.</p>
+          </div>
+          <div class="mode-toggle" role="group" aria-label="Modalidad de compra">
+            <button type="button" class="mode-btn active" data-mode="unico">Compra única</button>
+            <button type="button" class="mode-btn" data-mode="mensual">Con reposición mensual</button>
+          </div>
         </div>
 
         <div class="cards-grid">
-          <article class="card">
-            <div class="card-img-wrap">
-              <span class="badge">Esencial</span>
-              <img src="assets/kit-esencial.jpg" alt="Kit Recovery Esencial Anatta: pelota miofascial, banda de movilidad y bolsa de lienzo" />
+          <article class="kit-card" data-tilt>
+            <div class="kit-media">
+              <span class="kit-pill">Esencial</span>
+              <img src="assets/kit-esencial.jpg" alt="Kit Recovery Esencial Anatta" />
             </div>
-            <div class="card-body">
-              <div class="card-title-row">
+            <div class="kit-body">
+              <div class="kit-top">
                 <h3>Kit Recovery Esencial</h3>
-                <span class="price" data-price="kitEsencial">$21.500</span>
+                <span class="kit-price" id="priceEsencial">$21.500</span>
               </div>
-              <p class="card-desc">Todo lo necesario para descargar fascia, activar glúteos/hombros y mejorar la movilidad articular.</p>
-              <ul class="feature-list">
-                <li>Pelota de masaje miofascial (espalda, fascia plantar y cervical)</li>
-                <li>Banda textil antideslizante de resistencia media</li>
-                <li>Bolsa de lienzo Anatta para llevar en la mochila</li>
-                <li>Tarjeta impresa con rutina guiada de 5 minutos</li>
+              <div class="kit-subnote" id="noteEsencial">Pago único · Sin vencimiento</div>
+              <ul class="kit-list" id="listEsencial">
+                <li>Pelota de masaje miofascial (planta del pie, espalda y cervical)</li>
+                <li>Banda textil antideslizante de movilidad articular</li>
+                <li>Bolsa de lienzo Anatta + tarjeta con rutina de 5 min</li>
               </ul>
-              <button type="button" class="btn btn-primary" data-wa-trigger data-product="Kit Recovery Esencial ($21.500)">
+              <button type="button" class="btn btn-dark" id="btnEsencial" data-wa-trigger data-product="Kit Recovery Esencial ($21.500)">
                 Reservar Kit Esencial
               </button>
             </div>
           </article>
 
-          <article class="card">
-            <div class="card-img-wrap">
-              <span class="badge badge-accent">Más elegido</span>
-              <img src="assets/combo-pro.jpg" alt="Combo Recovery Pro Anatta con electrolitos de hidratación" />
+          <article class="kit-card" data-tilt>
+            <div class="kit-media">
+              <span class="kit-pill kit-pill-gold">Más elegido</span>
+              <img src="assets/combo-pro.jpg" alt="Combo Recovery Pro Anatta con electrolitos" />
             </div>
-            <div class="card-body">
-              <div class="card-title-row">
+            <div class="kit-body">
+              <div class="kit-top">
                 <h3>Combo Recovery Pro</h3>
-                <span class="price" data-price="comboPro">$36.500</span>
+                <span class="kit-price" id="pricePro">$36.500</span>
               </div>
-              <p class="card-desc">Recuperación mecánica + reposición mineral para días de calor y entrenamientos intensos.</p>
-              <ul class="feature-list">
+              <div class="kit-subnote" id="notePro">Kit físico + 1 caja cerrada de electrolitos (RNE/RNPA)</div>
+              <ul class="kit-list" id="listPro">
                 <li>Incluye todo el Kit Recovery Esencial completo</li>
-                <li>1 caja cerrada de electrolitos deportivos (15–20 sobres)</li>
-                <li>Productos nacionales sellados de origen con RNE y RNPA</li>
-                <li>Acceso a reposición mensual con beneficio en envío</li>
+                <li>Caja sellada de electrolitos deportivos (15–20 sobres)</li>
+                <li>Recordatorio al día 25 para reponer sin pagar otro kit</li>
               </ul>
-              <button type="button" class="btn btn-primary" data-wa-trigger data-product="Combo Recovery Pro + Electrolitos ($36.500)">
+              <button type="button" class="btn btn-gold" id="btnPro" data-wa-trigger data-product="Combo Recovery Pro ($36.500)">
                 Reservar Combo Pro
               </button>
             </div>
           </article>
         </div>
-
-        <div class="recompra-box">
-          <div>
-            <h3>Reposición Mensual de Electrolitos &amp; Magnesio</h3>
-            <p>
-              ¿Ya tenés tu kit físico? Recibí cada 30 días tu caja cerrada de hidratación o magnesio de marcas habilitadas ANMAT en CABA y GBA desde <strong data-price="reposicionMensual">$16.500</strong>.
-            </p>
-          </div>
-          <button type="button" class="btn btn-light" data-wa-trigger data-product="Reposición Mensual de Electrolitos / Magnesio">
-            Consultar Reposición
-          </button>
-        </div>
       </div>
     </section>
 
-    <section id="ritual" class="section">
+    <!-- Interacción 3: Timer interactivo Ritual Solar -->
+    <section id="ritual" class="section reveal">
       <div class="container">
         <div class="section-head">
-          <span class="eyebrow">Simple y Sostenible</span>
-          <h2>El Ritual Anatta de 5 Minutos</h2>
-          <p>Menos teoría, más consistencia. Tres pasos concretos apenas terminás de moverte.</p>
+          <span class="mono-tag">03 // Probalo ahora</span>
+          <h2>Ritual Solar de 5 Minutos</h2>
+          <p class="section-sub">Tocá una fase y dale Play al timer interactivo inspirado en el aro de Anatta.</p>
         </div>
 
-        <div class="steps-grid">
-          <div class="step-card">
-            <div class="step-num">01</div>
-            <h3>Liberación (2 min)</h3>
-            <p>Descargá la planta del pie, glúteos y zona escapular con la pelota miofascial para bajar la tensión acumulada.</p>
+        <div class="ritual-grid">
+          <div class="timer-panel">
+            <div class="solar-ring-wrap">
+              <svg viewBox="0 0 200 200" aria-hidden="true">
+                <circle cx="100" cy="100" r="82" fill="none" stroke="rgba(255,255,255,0.09)" stroke-width="12" />
+                <circle id="timerRing" class="solar-progress" cx="100" cy="100" r="82" fill="none" stroke="#FFC114" stroke-width="12" stroke-linecap="round" stroke-dasharray="515.22" stroke-dashoffset="0" />
+                <circle cx="100" cy="100" r="10" fill="#FFE066" />
+              </svg>
+              <div class="timer-readout">
+                <div class="timer-clock" id="timerClock">02:00</div>
+                <div class="timer-phase-label" id="timerLabel">FASE 01</div>
+              </div>
+            </div>
+
+            <div class="timer-controls">
+              <button type="button" class="btn btn-gold btn-sm" id="timerToggleBtn">Iniciar</button>
+              <button type="button" class="btn btn-ghost btn-sm" id="timerResetBtn">Reiniciar</button>
+            </div>
           </div>
-          <div class="step-card">
-            <div class="step-num">02</div>
-            <h3>Movilidad (2 min)</h3>
-            <p>Usá la banda textil en rotaciones suaves de cadera y hombros para recuperar rango articular sin impacto.</p>
-          </div>
-          <div class="step-card">
-            <div class="step-num">03</div>
-            <h3>Hidratación (1 min)</h3>
-            <p>Reponé sodio, potasio y magnesio con agua fría después de entrenar para cortar la fatiga del verano.</p>
+
+          <div class="phase-tabs">
+            <button type="button" class="phase-tab active" data-phase="0">
+              <div class="phase-tab-head">
+                <h3>01. Liberación Miofascial</h3>
+                <span class="mono-tag">02:00 MIN</span>
+              </div>
+              <p>Apoyá el peso lento sobre planta del pie, glúteos o escápulas durante 30 segundos por punto.</p>
+            </button>
+            <button type="button" class="phase-tab" data-phase="1">
+              <div class="phase-tab-head">
+                <h3>02. Movilidad Activa</h3>
+                <span class="mono-tag">02:00 MIN</span>
+              </div>
+              <p>Usá la banda de tela en rotaciones de hombros y apertura de cadera sin rebotes.</p>
+            </button>
+            <button type="button" class="phase-tab" data-phase="2">
+              <div class="phase-tab-head">
+                <h3>03. Hidratación Mineral</h3>
+                <span class="mono-tag">01:00 MIN</span>
+              </div>
+              <p>Disolvé 1 sobre de electrolitos en agua fría para reponer sodio, potasio y magnesio.</p>
+            </button>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="alianzas" class="section section-alt">
+    <!-- Interacción 4: FAQ Acordeón + B2B -->
+    <section id="faq" class="section section-sand reveal">
       <div class="container">
-        <div class="b2b-box">
-          <div>
-            <span class="eyebrow">Estudios, Running Clubs &amp; Proveedores</span>
-            <h2>Construyendo ecosistema wellness en Buenos Aires</h2>
-            <p>
-              Trabajamos junto a fabricantes nacionales, importadores de equipamiento fitness y distribuidoras oficiales de suplementación habilitada. Si querés sumar los kits a tu estudio de Pilates/funcional o enviarnos tu catálogo mayorista, escribinos directo.
-            </p>
+        <div class="section-head">
+          <span class="mono-tag">04 // Dudas Frecuentes</span>
+          <h2>Claro y sin vueltas</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-q">
+              <span>¿Los electrolitos y el magnesio están aprobados en Argentina?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              Sí. Trabajamos únicamente con marcas nacionales registradas que cuentan con RNE y RNPA vigentes ante ANMAT, entregadas en su envase cerrado y sellado de origen.
+            </div>
           </div>
-          <a href="#" class="btn btn-primary" data-email-link>Escribir por Email</a>
+          <div class="faq-item">
+            <button type="button" class="faq-q">
+              <span>¿Cómo funcionan las entregas en CABA y GBA?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              Coordinamos envíos en moto en 24–48 hs dentro de CABA y primer cordón de GBA, o punto de retiro sin costo en Capital Federal.
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-q">
+              <span>¿Cómo es la reposición mensual? ¿Me atan a una suscripción?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              Cero suscripciones automáticas con tarjeta. Al día 25 te mandamos un mensaje amigable por WhatsApp por si querés reponer tu caja de electrolitos o magnesio con envío bonificado.
+            </div>
+          </div>
+        </div>
+
+        <div class="b2b-banner">
+          <div>
+            <span class="mono-tag">Alianzas &amp; Proveedores</span>
+            <h2>¿Tenés un estudio, running club o lista mayorista?</h2>
+            <p>Armamos packs personalizados para alumnos y evaluamos nuevos proveedores en CABA/GBA todas las semanas.</p>
+          </div>
+          <a href="#" class="btn btn-gold" data-email-link>Escribir a Anatta</a>
         </div>
       </div>
     </section>
@@ -177,22 +313,22 @@
       <div class="footer-links">
         <a href="#" data-instagram-link target="_blank" rel="noopener noreferrer">Instagram</a>
         <a href="#" data-email-link>Email</a>
-        <a href="#kits" data-wa-trigger data-product="Consulta Anatta Recovery">WhatsApp</a>
+        <button type="button" data-wa-trigger data-product="Consulta general Anatta">WhatsApp</button>
       </div>
     </div>
   </footer>
 
-  <!-- Modal de respaldo cuando el número de WhatsApp aún no está configurado -->
+  <!-- Modal respaldo mientras WhatsApp está sin configurar -->
   <div class="modal-backdrop" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
     <div class="modal-card">
       <h3 id="modalTitle">Canal directo de Anatta</h3>
       <p id="modalMessage">
-        Estamos terminando de activar nuestra línea de WhatsApp Business. Mientras tanto, podés escribirnos directo por email o Instagram y te respondemos en el día en CABA &amp; GBA.
+        Estamos terminando de activar nuestra línea de WhatsApp Business. Mientras tanto, podés escribirnos por email o Instagram.
       </p>
       <div class="modal-actions">
-        <a href="#" class="btn btn-primary btn-sm" id="modalEmailBtn">Enviar Email</a>
-        <a href="#" class="btn btn-outline btn-sm" id="modalIgBtn" target="_blank" rel="noopener noreferrer">Ir a Instagram</a>
-        <button type="button" class="btn btn-outline btn-sm" id="modalCloseBtn">Cerrar</button>
+        <a href="#" class="btn btn-gold btn-sm" id="modalEmailBtn">Enviar Email</a>
+        <a href="#" class="btn btn-ghost btn-sm" id="modalIgBtn" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <button type="button" class="btn btn-ghost btn-sm" id="modalCloseBtn">Cerrar</button>
       </div>
     </div>
   </div>
