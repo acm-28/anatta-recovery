@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Logo Anatta">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#143D4D" />
+      <stop offset="45%" stop-color="#0C171C" />
+      <stop offset="100%" stop-color="#0B1114" />
+    </radialGradient>
+    <radialGradient id="orbGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF28A" />
+      <stop offset="65%" stop-color="#FFD43B" />
+      <stop offset="100%" stop-color="#FFB800" />
+    </radialGradient>
+    <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="14" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="url(#bgGlow)" />
+  <path d="M 110.1 347.1 A 172 172 0 0 1 347.1 110.1" fill="none" stroke="#FFC114" stroke-width="48" stroke-linecap="butt" />
+  <path d="M 401.9 164.9 A 172 172 0 0 1 164.9 401.9" fill="none" stroke="#FFC114" stroke-width="48" stroke-linecap="butt" />
+  <circle cx="256" cy="256" r="27" fill="url(#orbGlow)" filter="url(#softGlow)" />
+</svg>

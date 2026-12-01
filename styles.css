@@ -1,15 +1,16 @@
 :root {
-  --bg: #F6F3EC;
+  --bg: #F7F6F2;
   --surface: #FFFFFF;
-  --surface-alt: #EFECE3;
-  --sage: #1E352F;
-  --sage-light: #2B4A42;
-  --accent: #C88A56;
+  --surface-alt: #EFECE4;
+  --sage: #0E1A1F;
+  --sage-light: #172B33;
+  --accent: #E5A400;
+  --gold: #FFC114;
   --ink: #181A18;
   --muted: #5B615C;
-  --border: rgba(30, 53, 47, 0.12);
+  --border: rgba(14, 26, 31, 0.12);
   --radius: 18px;
-  --shadow: 0 18px 45px rgba(30, 53, 47, 0.08);
+  --shadow: 0 18px 45px rgba(14, 26, 31, 0.08);
 }
 
 *, *::before, *::after {
@@ -79,6 +80,7 @@ a {
   height: 38px;
   border-radius: 10px;
   object-fit: cover;
+  border: 1px solid rgba(255, 193, 20, 0.35);
 }
 
 .nav-links {
@@ -279,7 +281,8 @@ h1 {
 }
 
 .badge-accent {
-  background: var(--accent);
+  background: var(--gold);
+  color: var(--sage);
 }
 
 .card-body {
