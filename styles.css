@@ -1,0 +1,517 @@
+:root {
+  --bg: #F6F3EC;
+  --surface: #FFFFFF;
+  --surface-alt: #EFECE3;
+  --sage: #1E352F;
+  --sage-light: #2B4A42;
+  --accent: #C88A56;
+  --ink: #181A18;
+  --muted: #5B615C;
+  --border: rgba(30, 53, 47, 0.12);
+  --radius: 18px;
+  --shadow: 0 18px 45px rgba(30, 53, 47, 0.08);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: min(1140px, 92%);
+  margin-inline: auto;
+}
+
+/* Navbar */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(246, 243, 236, 0.88);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+}
+
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.9rem 0;
+  gap: 1rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.45rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--sage);
+}
+
+.brand img {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.nav-links {
+  display: none;
+  gap: 1.8rem;
+  font-size: 0.92rem;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: var(--sage);
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.85rem 1.45rem;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.92rem;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn-primary {
+  background: var(--sage);
+  color: #FFFFFF;
+  box-shadow: 0 10px 24px rgba(30, 53, 47, 0.2);
+}
+
+.btn-primary:hover {
+  background: var(--sage-light);
+}
+
+.btn-outline {
+  background: transparent;
+  border-color: var(--sage);
+  color: var(--sage);
+}
+
+.btn-outline:hover {
+  background: rgba(30, 53, 47, 0.06);
+}
+
+.btn-sm {
+  padding: 0.65rem 1.15rem;
+  font-size: 0.86rem;
+}
+
+/* Hero */
+.hero {
+  padding: 3.2rem 0 4rem;
+}
+
+.hero-grid {
+  display: grid;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.eyebrow {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.85rem;
+}
+
+h1, h2, h3 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  line-height: 1.12;
+  color: var(--sage);
+}
+
+h1 {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 600;
+  margin-bottom: 1.1rem;
+}
+
+.hero-sub {
+  font-size: 1.06rem;
+  color: var(--muted);
+  max-width: 52ch;
+  margin-bottom: 1.75rem;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin-bottom: 1.8rem;
+}
+
+.trust-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.pill {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 0.42rem 0.85rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  color: var(--sage);
+  font-weight: 500;
+}
+
+.hero-media {
+  position: relative;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  background: var(--surface-alt);
+}
+
+.hero-media img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+/* Sections */
+.section {
+  padding: 4rem 0;
+}
+
+.section-alt {
+  background: var(--surface-alt);
+}
+
+.section-head {
+  max-width: 640px;
+  margin-bottom: 2.5rem;
+}
+
+.section-head h2 {
+  font-size: clamp(2rem, 3.6vw, 2.9rem);
+  margin-bottom: 0.65rem;
+}
+
+.section-head p {
+  color: var(--muted);
+}
+
+/* Product Cards */
+.cards-grid {
+  display: grid;
+  gap: 1.8rem;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+}
+
+.card-img-wrap {
+  position: relative;
+  background: var(--surface-alt);
+}
+
+.card-img-wrap img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.badge {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  background: var(--sage);
+  color: #FFFFFF;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.38rem 0.8rem;
+  border-radius: 999px;
+}
+
+.badge-accent {
+  background: var(--accent);
+}
+
+.card-body {
+  padding: 1.7rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.card-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.card-title-row h3 {
+  font-size: 1.7rem;
+}
+
+.price {
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: var(--sage);
+  white-space: nowrap;
+}
+
+.card-desc {
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin-bottom: 1.1rem;
+}
+
+.feature-list {
+  list-style: none;
+  margin-bottom: 1.5rem;
+  display: grid;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.feature-list li::before {
+  content: "✓";
+  color: var(--accent);
+  font-weight: 700;
+  margin-right: 0.55rem;
+}
+
+.card-body .btn {
+  margin-top: auto;
+  width: 100%;
+}
+
+/* Recompra Banner */
+.recompra-box {
+  margin-top: 2rem;
+  background: var(--sage);
+  color: #F6F3EC;
+  border-radius: var(--radius);
+  padding: 2rem;
+  display: grid;
+  gap: 1.2rem;
+  align-items: center;
+}
+
+.recompra-box h3 {
+  color: #FFFFFF;
+  font-size: 1.75rem;
+  margin-bottom: 0.35rem;
+}
+
+.recompra-box p {
+  color: rgba(246, 243, 236, 0.85);
+  font-size: 0.95rem;
+}
+
+.btn-light {
+  background: #F6F3EC;
+  color: var(--sage);
+}
+
+.btn-light:hover {
+  background: #FFFFFF;
+}
+
+/* Steps */
+.steps-grid {
+  display: grid;
+  gap: 1.4rem;
+}
+
+.step-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.7rem;
+}
+
+.step-num {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1;
+  margin-bottom: 0.6rem;
+}
+
+.step-card h3 {
+  font-size: 1.45rem;
+  margin-bottom: 0.45rem;
+}
+
+.step-card p {
+  color: var(--muted);
+  font-size: 0.93rem;
+}
+
+/* B2B & Trust */
+.b2b-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 2.2rem;
+  display: grid;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.b2b-box h2 {
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  margin-bottom: 0.5rem;
+}
+
+.b2b-box p {
+  color: var(--muted);
+}
+
+/* Footer */
+.footer {
+  background: var(--sage);
+  color: rgba(246, 243, 236, 0.85);
+  padding: 2.8rem 0;
+  font-size: 0.9rem;
+}
+
+.footer-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.footer-brand {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.5rem;
+  letter-spacing: 0.14em;
+  color: #FFFFFF;
+  font-weight: 700;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.4rem;
+}
+
+.footer-links a:hover {
+  color: #FFFFFF;
+  text-decoration: underline;
+}
+
+/* Modal */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(24, 26, 24, 0.55);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  z-index: 100;
+}
+
+.modal-backdrop.open {
+  display: flex;
+}
+
+.modal-card {
+  background: var(--surface);
+  border-radius: var(--radius);
+  max-width: 440px;
+  width: 100%;
+  padding: 1.8rem;
+  box-shadow: var(--shadow);
+}
+
+.modal-card h3 {
+  font-size: 1.65rem;
+  margin-bottom: 0.6rem;
+}
+
+.modal-card p {
+  color: var(--muted);
+  font-size: 0.94rem;
+  margin-bottom: 1.2rem;
+}
+
+.modal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+@media (min-width: 768px) {
+  .nav-links {
+    display: flex;
+  }
+  .hero-grid {
+    grid-template-columns: 1.05fr 0.95fr;
+  }
+  .cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .steps-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .recompra-box {
+    grid-template-columns: 1fr auto;
+  }
+  .b2b-box {
+    grid-template-columns: 1.4fr auto;
+  }
+}
